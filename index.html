@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Assignment Submission</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="header">
+      <img src="logo.png" alt="Logo" class="logo">
+      <h1>👥Group Assignment Submission</h1>
+      <p>Select the assignments you are submitting and click <b>Submit</b>.</p>
+    </div>
+
+    <form id="assignmentForm" onsubmit="return false;">
+      <fieldset id="assignmentFieldset">
+        <legend>Assignment Details</legend>
+
+        <div class="item">
+          <input type="checkbox" id="a1" name="assignment"
+            value="Digital Assignment – HTML"
+            onchange="onAssignmentChange()"
+            onmouseover="onItemHover(this)"
+            onmouseout="onItemOut(this)">
+          <label for="a1">Digital Assignment – HTML</label>
+        </div>
+
+        <div class="item">
+          <input type="checkbox" id="a2" name="assignment"
+            value="Digital Assignment – HTML CSS"
+            onchange="onAssignmentChange()"
+            onmouseover="onItemHover(this)"
+            onmouseout="onItemOut(this)">
+          <label for="a2">Digital Assignment – HTML CSS</label>
+        </div>
+
+        <div class="item">
+          <input type="checkbox" id="a3" name="assignment"
+            value="Digital Assignment – JS"
+            onchange="onAssignmentChange()"
+            onmouseover="onItemHover(this)"
+            onmouseout="onItemOut(this)">
+          <label for="a3">Digital Assignment – JS</label>
+        </div>
+
+        <div class="item">
+          <input type="checkbox" id="a4" name="assignment"
+            value="Lab Assignment – Form Creation"
+            onchange="onAssignmentChange()"
+            onmouseover="onItemHover(this)"
+            onmouseout="onItemOut(this)">
+          <label for="a4">Lab Assignment – Form Creation</label>
+        </div>
+
+        <div class="item">
+          <input type="checkbox" id="a5" name="assignment"
+            value="Lab Assignment – Form Validation"
+            onchange="onAssignmentChange()"
+            onmouseover="onItemHover(this)"
+            onmouseout="onItemOut(this)">
+          <label for="a5">Lab Assignment – Form Validation</label>
+        </div>
+
+        <div class="actions">
+          <button type="button" onclick="submitAssignments()">Submit</button>
+          <button type="button" class="resetBtn" onclick="resetForm()">Reset</button>
+        </div>
+
+      </fieldset>
+    </form>
+
+    <div id="result">
+      <h2>Result</h2>
+      <div id="resultBody">No submission yet.</div>
+    </div>
+
+    <div class="footer">
+      <p>✨📖Assignment Submission Portal</p>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
